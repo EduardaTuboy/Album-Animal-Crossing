@@ -9,9 +9,10 @@
 }
 
 .sticker img {
-  width: 204px;
-  border-top-left-radius: 30px;
-  border-top-right-radius: 30px;
+  width: 204px !important;
+  border-top-left-radius: 30px !important;
+  border-top-right-radius: 30px !important;
+  margin-top: 0px !important;
 }
 
 .sticker span {
@@ -63,7 +64,7 @@
 }
 
 .name_gender img {
-  width: 40px;
+  width: 40px !important;
 }
 
 .description {
