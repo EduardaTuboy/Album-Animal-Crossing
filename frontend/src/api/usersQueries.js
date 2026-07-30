@@ -39,7 +39,7 @@ export const useClaimCard = () => {
   return useMutation({
     mutationFn: (email) => claimUserCard(email),
     onSuccess: (data, email) => {
-      // Invalida o cache e força a atualização das cartas na tela
+      // Invalidates the cache and forces the update of cards on home screen
       queryClient.invalidateQueries({
         queryKey: ["userProfile", email],
       });

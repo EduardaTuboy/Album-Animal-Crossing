@@ -49,23 +49,23 @@
   margin-left: -60px;
 }
 
-/* Animation overlay container for full-screen dimming and centering */
 .animation-overlay {
-  position: fixed; /* Fixed relative to the viewport */
+  position: fixed;
   top: 0;
   left: 0;
-  width: 100vw; /* Full viewport width and height */
+  width: 100vw;
   height: 100vh;
-  background-color: #00880088; /* The requested semi-transparent green overlay */
+  background-color:#0e3e29ad;
   display: flex;
-  justify-content: center; /* Center horizontally */
-  align-items: center; /* Center vertically */
-  z-index: 9999; /* Ensure it's on top of everything, including statistics */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
 }
 
-/* Specific styling for the animation image frame */
-.animation-frame {
-  max-width: 60%; /* Don't allow it to expand to full width on large screens */
-  max-height: 60%; /* Don't make it too tall on small devices */
-  display: block; /* Centers within the flex container */
+.animation-overlay .animation-frame {
+  width: 250px;
+  height: auto;
+  display: block;
+  margin-top: 0;
 }
+
